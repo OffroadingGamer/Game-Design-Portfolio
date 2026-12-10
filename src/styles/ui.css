@@ -199,7 +199,8 @@ html:not(.webgl) .map2d {
 .panel-meta dt { font-weight: 700; }
 .panel-meta dd { margin: 0; }
 .media { margin: 0; border: var(--ol) solid var(--ink); border-radius: var(--r); overflow: hidden; background: var(--ink); }
-.media img, .media video { width: 100%; height: auto; }
+.media img, .media video { width: 100%; height: auto; max-height: 70vh; object-fit: contain; }
+.media figcaption { padding: 10px 14px; background: var(--paper); border-top: var(--ol) solid var(--ink); font-size: 14px; color: var(--ink-soft); }
 .beats { display: grid; gap: 12px; counter-reset: beat; }
 .beat { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; align-items: start; padding: 14px 16px; border: 2px solid var(--ink); border-radius: 12px; }
 .beat::before {

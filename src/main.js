@@ -63,6 +63,7 @@ const sectionIO = new IntersectionObserver(
   (entries) => {
     for (const e of entries) {
       if (!e.isIntersecting) continue;
+      if (new URLSearchParams(location.search).has('view')) return;
       sectionFocus = e.target.dataset.focus;
       root.dataset.focus = sectionFocus;
       if (!panels.route) world?.focus(sectionFocus);
@@ -103,6 +104,9 @@ function boot3d() {
       world = w;
       root.classList.add('webgl');
       const route = panels.route;
+      // ?view=level:<slug> frames one level without opening its panel (model QA, screenshots).
+      const view = new URLSearchParams(location.search).get('view');
+      if (view) sectionFocus = view;
       world.focus(route?.startsWith('level/') ? `level:${route.slice(6)}` : sectionFocus, { instant: true });
       if (route) world.pause();
     })

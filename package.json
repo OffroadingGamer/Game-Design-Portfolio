@@ -12,6 +12,7 @@
     "three": "^0.187.0"
   },
   "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
     "@playwright/test": "^1.66.0",
     "vite": "^8.4.2"
   }

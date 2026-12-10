@@ -109,7 +109,7 @@ export function renderWorlds(c) {
 function media(m) {
   if (m.type === 'video')
     return `<figure class="media media-video"><video src="${esc(m.src)}"${m.poster ? ` poster="${esc(m.poster)}"` : ''} controls loop muted playsinline preload="none" aria-label="${esc(m.alt)}"></video></figure>`;
-  return `<figure class="media"><img src="${esc(m.src)}" alt="${esc(m.alt)}" loading="lazy" decoding="async"></figure>`;
+  return `<figure class="media"><img src="${esc(m.src)}" alt="${esc(m.alt)}" loading="lazy" decoding="async">${m.caption ? `<figcaption>${md(m.caption)}</figcaption>` : ''}</figure>`;
 }
 
 function levelPanel(c, slug, idx) {

@@ -125,13 +125,22 @@
           "type": "image",
           "src": "assets/img/delivery-driver-gameplay-screenshots.jpg",
           "alt": "Delivery Driver gameplay screenshots",
-          "poster": null
+          "poster": null,
+          "caption": null
+        },
+        {
+          "type": "image",
+          "src": "assets/img/delivery-driver-palette-flip.jpg",
+          "alt": "Delivery Driver: a standard level in greens beside the final level, flipped to a pink and purple palette",
+          "poster": null,
+          "caption": "Left: a standard level. Right: the final level, with the palette flipped away from the base greens."
         },
         {
           "type": "video",
           "src": "assets/video/delivery-driver-gameplay.mp4",
           "alt": "Delivery Driver gameplay",
-          "poster": "assets/img/delivery-driver-poster.jpg"
+          "poster": "assets/img/delivery-driver-poster.jpg",
+          "caption": null
         }
       ],
       "links": [
@@ -180,7 +189,8 @@
           "type": "image",
           "src": "assets/img/shots-per-second-damage-by-weapon.png",
           "alt": "Shots-per-second damage by weapon",
-          "poster": null
+          "poster": null,
+          "caption": null
         }
       ],
       "links": [
@@ -285,7 +295,8 @@
           "type": "image",
           "src": "assets/img/remnants-cover.webp",
           "alt": "Remnants: A Monster's Mourning cover art: the grey-skinned hero sits on a rock holding a glowing memory, his sister's face in the sky above, with a knight, robed cultists and a row of skeletons waiting below",
-          "poster": null
+          "poster": null,
+          "caption": null
         }
       ],
       "links": [
@@ -339,7 +350,8 @@
           "type": "image",
           "src": "assets/img/spice-expert-ramu-cover.webp",
           "alt": "Spice Expert: Ramu cover art: Ramu, a line cook in a bandana, works a flaming pan under a rail of order tickets in a busy restaurant kitchen",
-          "poster": null
+          "poster": null,
+          "caption": null
         }
       ],
       "links": [
@@ -563,10 +575,90 @@
   "models": {
     "pakwan-rhapsody": null,
     "spice-expert-ramu": null,
-    "remnants-a-monsters-mourning": null,
-    "delivery-driver": null,
-    "drg-weapon-balance": null,
-    "avatar": null
+    "remnants-a-monsters-mourning": [
+      {
+        "src": "assets/models/remnants/shrine_candles.glb",
+        "size": 1.5,
+        "x": -0.35,
+        "y": 0,
+        "z": -0.4,
+        "ry": 0
+      },
+      {
+        "src": "assets/models/remnants/gravestone.glb",
+        "size": 0.55,
+        "x": 0.8,
+        "y": 0,
+        "z": -0.25,
+        "ry": -15.0
+      },
+      {
+        "src": "assets/models/remnants/hero.glb",
+        "height": 1.3,
+        "x": 0.2,
+        "y": 0,
+        "z": 0.45,
+        "ry": 10.0,
+        "idle": "assets/models/anims/idle.glb"
+      }
+    ],
+    "delivery-driver": [
+      {
+        "src": "assets/models/delivery-driver/car.glb",
+        "size": 1.9,
+        "x": -0.15,
+        "y": 0,
+        "z": -0.15,
+        "ry": -30.0
+      },
+      {
+        "src": "assets/models/delivery-driver/driver.glb",
+        "height": 1.0,
+        "x": 0.85,
+        "y": 0,
+        "z": 0.6,
+        "ry": -20.0,
+        "idle": "assets/models/anims/idle.glb"
+      }
+    ],
+    "drg-weapon-balance": [
+      {
+        "src": "assets/models/drg/bucket_pickaxes.glb",
+        "size": 0.9,
+        "x": -0.45,
+        "y": 0,
+        "z": -0.1,
+        "ry": 0
+      },
+      {
+        "src": "assets/models/drg/pickaxe_gold.glb",
+        "height": 1.0,
+        "x": 0.45,
+        "y": 0,
+        "z": 0.25,
+        "ry": 30.0
+      },
+      {
+        "src": "assets/models/drg/hammer.glb",
+        "height": 0.9,
+        "x": 0.1,
+        "y": 0,
+        "z": -0.55,
+        "ry": -40.0
+      }
+    ],
+    "avatar": [
+      {
+        "src": "assets/models/avatar/protagonist.glb",
+        "height": 1.35,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "ry": 0,
+        "idle": "assets/models/anims/idle.glb",
+        "walk": "assets/models/anims/walk.glb"
+      }
+    ]
   },
   "menus": {
     "character": "Character Sheet",

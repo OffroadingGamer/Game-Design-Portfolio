@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { part, toon } from './toon.js';
 import { landmark, tree, cloud, avatar as makeAvatar } from './placeholders.js';
-import { loadSlotModel } from './models.js';
+import { loadSlot, slotParts } from './models.js';
 import { CameraRig } from './camera.js';
 
 const LEVEL_SPACING = 4.4;
@@ -143,19 +143,22 @@ export async function createWorld({ container, labelsEl, tipEl, data, reducedMot
 
   // ---- user GLBs replace placeholders (non-blocking) ----
   const mixers = [];
-  for (const [slot, url] of Object.entries(data.models || {})) {
-    if (!url) continue;
+  let setPlayerWalking = () => {};
+  for (const [slot, value] of Object.entries(data.models || {})) {
+    const parts = slotParts(value, slot === 'avatar' ? 0.9 : 2.1);
+    if (!parts.length) continue;
     const L = levels.get(slot);
     const holder = L ? L.holder : slot === 'avatar' ? player : null;
     if (!holder) continue;
-    loadSlotModel(assetBase + url, C, slot === 'avatar' ? 0.9 : 2.1)
-      .then(({ root, mixer }) => {
+    loadSlot(parts, C, assetBase)
+      .then(({ root, mixers: ms, setWalking }) => {
         holder.clear();
         if (L) root.traverse((o) => (o.userData.slug = slot));
         else root.traverse((o) => (o.raycast = () => {}));
         holder.add(root);
         if (L) measureLabel(L);
-        if (mixer) mixers.push(mixer);
+        else setPlayerWalking = setWalking;
+        mixers.push(...ms);
       })
       .catch((err) => console.warn(`Model for slot "${slot}" failed to load, keeping placeholder.`, err));
   }
@@ -250,7 +253,8 @@ export async function createWorld({ container, labelsEl, tipEl, data, reducedMot
   });
 
   // ---- loop ----
-  const clock = new THREE.Clock();
+  // Minimal clock (THREE.Clock is deprecated).
+  const clock = { last: performance.now(), elapsedTime: 0, getDelta() { const n = performance.now(); const d = (n - this.last) / 1000; this.last = n; this.elapsedTime += d; return d; } };
   const v = new THREE.Vector3();
   let running = false;
   let paused = false;
@@ -292,7 +296,9 @@ export async function createWorld({ container, labelsEl, tipEl, data, reducedMot
       }
     }
     if (hop.k < 1) {
+      setPlayerWalking(true);
       hop.k = Math.min(1, hop.k + dt / 0.7);
+      if (hop.k === 1) setPlayerWalking(false);
       player.position.lerpVectors(hop.from, hop.to, hop.k);
       player.position.y += Math.sin(hop.k * Math.PI) * 1.6;
       player.lookAt(hop.to.x, player.position.y, hop.to.z);
@@ -333,7 +339,10 @@ export async function createWorld({ container, labelsEl, tipEl, data, reducedMot
           hop.from.copy(player.position);
           hop.to.copy(standAt(L));
           hop.k = reducedMotion || instant ? 1 : 0;
-          if (hop.k === 1) player.position.copy(hop.to);
+          if (hop.k === 1) {
+            player.position.copy(hop.to);
+            setPlayerWalking(false);
+          }
         }
       }
       // Render the end state even while paused (e.g. a panel is open on top).
@@ -342,6 +351,7 @@ export async function createWorld({ container, labelsEl, tipEl, data, reducedMot
         if (hop.k < 1) {
           hop.k = 1;
           player.position.copy(hop.to);
+          setPlayerWalking(false);
         }
         renderer.render(scene, camera);
       }
@@ -357,6 +367,7 @@ export async function createWorld({ container, labelsEl, tipEl, data, reducedMot
       if (hop.k < 1) {
         hop.k = 1;
         player.position.copy(hop.to);
+        setPlayerWalking(false);
       }
       renderer.render(scene, camera);
     },
