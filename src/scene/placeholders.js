@@ -72,7 +72,54 @@ function cabinet(C) {
   return g;
 }
 
-const BY_SLUG = { 'pakwan-rhapsody': stall, 'delivery-driver': van, 'drg-weapon-balance': chart };
+/** Ruined shrine with a floating memory shard (Remnants: A Monster's Mourning). */
+function shrine(C) {
+  const g = new THREE.Group();
+  const ink = C.ink;
+  const stone = new THREE.Color(C.sand).multiplyScalar(0.62);
+  g.add(part(box(1.9, 0.22, 1.3), stone, ink, { y: 0.11 }));
+  g.add(part(cyl(0.2, 0.24, 1.7, 7), stone, ink, { x: -0.65, y: 1.07, z: -0.3 }));
+  g.add(part(cyl(0.2, 0.24, 0.9, 7), stone, ink, { x: 0.65, y: 0.67, z: -0.3 }));
+  g.add(part(box(0.5, 0.18, 0.4), stone, ink, { x: 0.75, y: 0.3, z: 0.35, ry: 0.5, rz: 0.2 })); // fallen chunk
+  g.add(part(box(0.5, 0.7, 0.16), C.ink_soft, ink, { x: 0, y: 0.57, z: 0.25 })); // tombstone
+  const shard = part(new THREE.OctahedronGeometry(0.26, 0), C.coin, ink, { y: 1.75 });
+  shard.scale.set(0.7, 1.3, 0.7);
+  g.add(shard);
+  g.userData.animate = (t) => {
+    shard.rotation.y = t * 0.9;
+    shard.position.y = 1.75 + Math.sin(t * 1.7) * 0.1;
+  };
+  return g;
+}
+
+/** Spice tray of coloured mounds beside a kadhai (Spice Expert: Ramu). */
+function spices(C) {
+  const g = new THREE.Group();
+  const ink = C.ink;
+  g.add(part(box(1.9, 0.18, 1.2), C.sand, ink, { y: 0.09 }));
+  const mounds = [C.heart, C.coin, C.grass_dark, '#B5651D', C.heart, C.coin];
+  mounds.forEach((c, i) => {
+    const x = -0.6 + (i % 3) * 0.6;
+    const z = i < 3 ? -0.28 : 0.3;
+    g.add(part(cyl(0.22, 0.24, 0.1, 10), C.paper, ink, { x, y: 0.23, z }));
+    g.add(part(new THREE.ConeGeometry(0.17, 0.2, 9), c, ink, { x, y: 0.38, z, outline: false }));
+  });
+  const kadhai = part(new THREE.SphereGeometry(0.42, 12, 6, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2), C.ink_soft, ink, { x: 0.15, y: 0.95, z: 0.05 });
+  g.add(part(cyl(0.12, 0.12, 0.4, 8), C.ink_soft, ink, { x: 0.15, y: 0.55, z: 0.05 }));
+  g.add(kadhai);
+  const flame = part(new THREE.ConeGeometry(0.12, 0.3, 7), C.coin, ink, { x: 0.15, y: 0.64, z: 0.05, rx: Math.PI, outline: false });
+  g.add(flame);
+  g.userData.animate = (t) => flame.scale.set(1, 0.8 + Math.abs(Math.sin(t * 9)) * 0.4, 1);
+  return g;
+}
+
+const BY_SLUG = {
+  'pakwan-rhapsody': stall,
+  'delivery-driver': van,
+  'drg-weapon-balance': chart,
+  'remnants-a-monsters-mourning': shrine,
+  'spice-expert-ramu': spices,
+};
 const BY_KIND = { game: cabinet, breakdown: chart };
 
 export function landmark(slug, kind, C) {

@@ -43,19 +43,19 @@
       "label": "Years designing systems"
     },
     {
-      "value": 20,
-      "suffix": "+",
-      "label": "Levels designed"
+      "value": 6,
+      "suffix": "th",
+      "label": "Place of 100 jam entries"
     },
     {
       "value": 3,
       "suffix": "",
-      "label": "Platforms built for"
+      "label": "Games released"
     },
     {
-      "value": 24,
-      "suffix": "",
-      "label": "Weapons balanced (DRG study)"
+      "value": 20,
+      "suffix": "+",
+      "label": "Levels designed"
     }
   ],
   "worlds": [
@@ -64,9 +64,11 @@
       "number": 1,
       "name": "Game Projects",
       "kind": "game",
-      "blurb": "Games I've designed systems for, from co-op F2P to hyper-casual.",
+      "blurb": "Games I've designed systems for: co-op F2P, tower defence, horde survival and hyper-casual. The two RUN.game titles are solo; I designed and balanced them and directed the build through AI agents.",
       "levels": [
         "pakwan-rhapsody",
+        "spice-expert-ramu",
+        "remnants-a-monsters-mourning",
         "delivery-driver"
       ]
     },
@@ -236,9 +238,133 @@
           "href": "https://github.com/CrackedKeyboardsInc/PakwanRhapsody"
         }
       ]
+    },
+    "remnants-a-monsters-mourning": {
+      "slug": "remnants-a-monsters-mourning",
+      "kind": "game",
+      "flagship": false,
+      "title": "Remnants: A Monster's Mourning",
+      "short_title": "Remnants",
+      "tagline": "In chapters · 3D horde survival",
+      "blurb": "A portrait 3D hack-and-slash for phones: a half-human, half-monster hero holds off a cult by day and a skeleton horde by night while he recovers memories of his sister. It started as an October jam entry and kept growing. Chapters 1 and 2 are public; Chapter 3 is coming.",
+      "studio": "Solo · RUN.game",
+      "years": "2026",
+      "meta": {
+        "Role": "Solo designer (systems, level design, balance, playtests)",
+        "Origin": "RUN October Jam 2026, \"Monster Mash\"",
+        "Platform": "Mobile-first (RUN.game), portrait, one thumb; tested on a Samsung S20 FE",
+        "Stack": "TypeScript, three.js, Vite, RUN SDK",
+        "Build": "I designed, balanced and playtested it, and directed the implementation through a Claude Code multi-agent workflow: written briefs, one agent per system, a QA gate and 45 automated checks before every merge",
+        "Status": "Chapters 1 and 2 public (v1.36.0), Chapter 3 in development"
+      },
+      "beats": [
+        {
+          "tag": "Problem",
+          "text": "A horde game on a phone loses people two ways: too easy to feel anything, or too hard to come back to. Each chapter runs **Day, Night, Day, Night, a memory, then a boss**, and one day-and-night pair has to fit a **5 to 10 minute session**, played with one thumb in portrait."
+        },
+        {
+          "tag": "Process",
+          "text": "New forms come from beating bosses (Rend, Bone Edge, Maul, Lash). Between levels you **pick 1 of 3 scrolls** from a 28-scroll catalogue: mobility, attack timing, specials and skills. It replaced the currency-bought skill tree in my first GDD, so every level now ends in a choice instead of a balance to save up."
+        },
+        {
+          "tag": "Finding",
+          "text": "Night finishers fired at 25 skeletons alive. Two measured runs showed a player who is actually fighting **never gets past 24 of the 28**, so the finisher only ever came from the timer. I dropped it to 22 on Nights 2 to 4 and gave Night 3, where the push trickles in through gates, its own rule. My own playtest found that **\"Rise again\" wiped the level's kills and time**, so runs now persist until a win or a quit, falls cost points, and every level ends in an S/A/B/C rank."
+        },
+        {
+          "tag": "Decision",
+          "text": "Difficulty adapts, but **only the pacing**. Three hidden tiers, read from in-play signals on the device, change spawn pacing, wave sizes and lulls; **enemy health and damage never change**. A boss that beats you three times eases one step without telling you: longer gaps and wind-ups, shorter combos, same health and damage."
+        },
+        {
+          "tag": "Retention",
+          "text": "A post-launch audit found nothing reached a player once they left: no reminder, and a chapter-end card that said nothing about what came next. I added a \"what's next\" line that flips through **LiveOps config** without a build, and **two return reminders**, about 24 and 72 hours out, then silence. No ads, no energy, no login streaks and no FOMO events, by design: a new chapter is the reason to come back."
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/remnants-cover.webp",
+          "alt": "Remnants: A Monster's Mourning cover art: the grey-skinned hero sits on a rock holding a glowing memory, his sister's face in the sky above, with a knight, robed cultists and a row of skeletons waiting below",
+          "poster": null
+        }
+      ],
+      "links": [
+        {
+          "label": "Play it on RUN",
+          "href": "https://run.world/puneetmakes/remnants-a-monsters-mourning"
+        }
+      ]
+    },
+    "spice-expert-ramu": {
+      "slug": "spice-expert-ramu",
+      "kind": "game",
+      "flagship": false,
+      "title": "Spice Expert: Ramu",
+      "short_title": "Spice Expert",
+      "tagline": "6th of 100 · Tower defence",
+      "blurb": "A portrait kitchen tower defence: stations are towers, dish tickets are enemies, and anything that reaches the pass is a walkout. Built solo for RUN's September Jam 2026, where it placed 6th of 100 entries.",
+      "studio": "Solo · RUN.game",
+      "years": "2026",
+      "meta": {
+        "Role": "Solo designer (design, balance, economy, playtests)",
+        "Jam": "RUN September Jam 2026, theme \"Back to Work\"",
+        "Platform": "Web and mobile (RUN.game), portrait, English and Hindi",
+        "Stack": "TypeScript, Pixi.js, React, Vite, RUN SDK (from RUN's tower-defence starter kit)",
+        "Build": "I designed, balanced and playtested it, and directed the implementation through a Claude Code multi-agent workflow that wrote most of the code"
+      },
+      "beats": [
+        {
+          "tag": "Problem",
+          "text": "The jam theme was **Back to Work**, and the easy answer was a kitchen skin on a generic tower defence. I made the job the rules instead: stations are towers, dish tickets are enemies, the rail is the path, and a ticket that reaches the pass is a **walkout**. It also had to teach itself to someone arriving from a shared link, so a cold boot drops you straight into a run."
+        },
+        {
+          "tag": "Process",
+          "text": "I capped the design at **two primary mechanics** on day one and marked everything else cuttable. The simulation runs apart from the renderer, so one command plays **five scripted play styles** against the real engine. Each result is a contract, not an observation: the balanced player loses **no lives on levels 1 to 12**, the miser must still lose, and a fully upgraded player must die **between levels 85 and 110**. It held across 24 build rounds."
+        },
+        {
+          "tag": "Finding",
+          "text": "The simulation showed competent players **out-earning the difficulty curve** and flattening the back half. The live funnel backed the opening: of 824 sessions, **81% started a run and 54% cleared wave 1** with no tutorial gate. The real leak was the 19% who never started at all."
+        },
+        {
+          "tag": "Decision",
+          "text": "I put a **deliberate income cliff at level 11**: the wave bonus drops from 25 to 6 and kill bounties to 0.55x, about **76% less income** in one step, so the mid-game is about placement, not money. The maxed player dying at level 90 instead of the cap is that cliff working. I also **cut a finished-looking second mode**, a conveyor-belt kitchen that was never the reason anyone played: 7 files, 165 to 123 assets, 906 kB lighter."
+        },
+        {
+          "tag": "Result",
+          "text": "**6th of 100 entries, 638 daily unique players and 942 plays.** The miss I learned most from: I put a daily reward on the main menu, the one screen a cold boot never shows, and **its popup opened zero times across 29 players**. Where a player starts is a constraint on everything you add later."
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/spice-expert-ramu-cover.webp",
+          "alt": "Spice Expert: Ramu cover art: Ramu, a line cook in a bandana, works a flaming pan under a rail of order tickets in a busy restaurant kitchen",
+          "poster": null
+        }
+      ],
+      "links": [
+        {
+          "label": "Play it on RUN",
+          "href": "https://run.world/puneetmakes/spice-expert-ramu"
+        },
+        {
+          "label": "Source and full design record on GitHub",
+          "href": "https://github.com/OffroadingGamer/Spice-Expert-Ramu"
+        }
+      ]
     }
   },
   "experience": [
+    {
+      "id": "independent",
+      "role": "Independent Game Designer",
+      "org": "RUN.game (solo releases)",
+      "org_kind": "Independent",
+      "start": 2026,
+      "end": null,
+      "logo": null,
+      "summary": "Designed, balanced and shipped two mobile-first games solo on RUN.game: Spice Expert: Ramu, a kitchen tower defence that placed 6th of 100 entries in RUN's September Jam 2026, and Remnants: A Monster's Mourning, a story-led 3D horde survival game released in chapters. Owned design, economy, analytics and playtests, and directed the implementation through a Claude Code multi-agent workflow.",
+      "links": []
+    },
     {
       "id": "cracked-keyboards",
       "role": "Game & Systems Designer · Co-Founder",
@@ -331,9 +457,11 @@
         "items": [
           "Core loops",
           "Difficulty scaling",
+          "Adaptive difficulty",
           "Progression",
           "F2P economy (IAP / ads)",
           "Game balancing",
+          "Balance simulation",
           "Monetization tuning"
         ]
       },
@@ -348,11 +476,26 @@
         ]
       },
       {
+        "group": "Live ops & analytics",
+        "items": [
+          "Funnel design",
+          "FTUE",
+          "Retention design",
+          "Return notifications",
+          "Leaderboards",
+          "LiveOps config",
+          "Rewarded ads"
+        ]
+      },
+      {
         "group": "Production & UX",
         "items": [
           "GDD authoring",
           "UX / onboarding",
           "Level design",
+          "Game feel",
+          "Localisation (EN / HI)",
+          "Scope cutting",
           "Rapid prototyping",
           "Playtest-driven iteration"
         ]
@@ -378,6 +521,25 @@
         ]
       },
       {
+        "group": "Web stack (shipped with)",
+        "items": [
+          "TypeScript",
+          "three.js",
+          "Pixi.js",
+          "React",
+          "Vite",
+          "RUN SDK"
+        ]
+      },
+      {
+        "group": "AI-directed development",
+        "items": [
+          "Claude Code multi-agent workflows",
+          "Agent briefs & QA gates",
+          "Regression checks"
+        ]
+      },
+      {
         "group": "Pipeline & tools",
         "items": [
           "Git",
@@ -391,6 +553,8 @@
   },
   "models": {
     "pakwan-rhapsody": null,
+    "spice-expert-ramu": null,
+    "remnants-a-monsters-mourning": null,
     "delivery-driver": null,
     "drg-weapon-balance": null,
     "avatar": null

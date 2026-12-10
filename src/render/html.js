@@ -55,7 +55,7 @@ export function renderIntro(c) {
   const stats = c.stats
     .map(
       (s) =>
-        `<li class="stat"><span class="stat-num" data-target="${s.value}" data-suffix="${esc(s.suffix)}">${s.value}${esc(s.suffix)}</span><span class="stat-lbl">${esc(s.label)}</span></li>`,
+        `<li class="stat"><span class="stat-num"${/^[a-z]/i.test(s.suffix) ? '' : ` data-target="${s.value}" data-suffix="${esc(s.suffix)}"`}>${s.value}${esc(s.suffix)}</span><span class="stat-lbl">${esc(s.label)}</span></li>`,
     )
     .join('');
   return `
