@@ -131,9 +131,10 @@ function levelPanel(c, slug, idx) {
       <h2 class="panel-h" id="panel-level-${esc(slug)}-h">${esc(p.title)}</h2>
     </header>
     ${meta ? `<dl class="panel-meta">${meta}</dl>` : ''}
-    ${p.media.map(media).join('')}
+    ${p.media.slice(0, 1).map(media).join('')}
     <h3 class="sub-h">Level briefing</h3>
     <ol class="beats">${beats}</ol>
+    ${p.media.length > 1 ? `<h3 class="sub-h">From the work</h3>${p.media.slice(1).map(media).join('')}` : ''}
     ${links ? `<div class="panel-links">${links}</div>` : ''}
   </section>`;
 }
