@@ -8,10 +8,11 @@
     "name": "Puneet Pandit",
     "headline": "Game & Systems Designer",
     "focus": "Co-op · F2P · Mobile-first",
-    "pitch": "I tune the systems behind co-op games: **loops, economies, and difficulty** that hold up under real players. Co-founder and lead designer on **Pakwan Rhapsody**.",
-    "summary": "Game and systems designer specialized in co-op, free-to-play, mobile-first multiplayer. Co-founder of Cracked Keyboards, lead designer on Pakwan Rhapsody.",
+    "pitch": "I tune the systems behind games: **loops, economies, and difficulty** that hold up under real players. Latest: two solo RUN.game releases, **Spice Expert: Ramu** (6th of 100 jam entries) and **Remnants: A Monster's Mourning**. Before that, co-founder and lead designer on **Pakwan Rhapsody**.",
+    "summary": "Game and systems designer for mobile-first games. Solo RUN.game releases Spice Expert: Ramu (6th of 100 jam entries) and Remnants: A Monster's Mourning; previously co-founder of Cracked Keyboards Inc. and lead designer on Pakwan Rhapsody.",
     "about": [
-      "For the last two years I co-founded **Cracked Keyboards**, an indie studio, where I owned core gameplay systems end to end: the co-op loop, the multiplayer architecture, the difficulty progression, and the free-to-play economy for our cross-platform title **Pakwan Rhapsody**.",
+      "Since September 2026 I've been designing and shipping solo on **RUN.game**: **Spice Expert: Ramu**, a kitchen tower defence that placed 6th of 100 in RUN's September Jam, and **Remnants: A Monster's Mourning**, a 3D horde-survival game released in chapters. I design, balance and playtest them, and direct the build through a Claude Code agent workflow.",
+      "Before that I spent three years as co-founder of **Cracked Keyboards Inc.**, an indie studio, where I owned core gameplay systems end to end on our cross-platform co-op title **Pakwan Rhapsody**: the co-op loop, the multiplayer architecture, the difficulty progression, and the free-to-play economy.",
       "What I care about is the part of design that never shows up in a screenshot: **why a system holds together**, where it breaks under real players, and what to actually change versus what to leave alone. Most of my work lives in spreadsheets and playtests before it reaches a build."
     ],
     "location": "Delhi, India",
@@ -38,7 +39,7 @@
   },
   "stats": [
     {
-      "value": 2,
+      "value": 3,
       "suffix": "+",
       "label": "Years designing systems"
     },
@@ -90,13 +91,13 @@
       "flagship": false,
       "title": "Delivery Driver",
       "short_title": null,
-      "tagline": "Cracked Keyboards · Hyper-casual",
+      "tagline": "Cracked Keyboards Inc. · Hyper-casual",
       "blurb": "A hyper-casual runner built around session and difficulty design: keeping a 5–15 minute loop fresh through variation and pacing, not depth.",
-      "studio": "Cracked Keyboards",
+      "studio": "Cracked Keyboards Inc.",
       "years": null,
       "meta": {
         "Type": "2D hyper-casual delivery runner",
-        "Team": "4 — a Cracked Keyboards production",
+        "Team": "4 — a Cracked Keyboards Inc. production",
         "Role": "Game & systems design",
         "Platform": "Android (APK) & browser (Unity)",
         "Status": "Released"
@@ -205,7 +206,7 @@
       "short_title": null,
       "tagline": "Flagship · Co-op F2P",
       "blurb": "A high-pressure co-op cooking game themed on regional Indian cuisines. Cross-platform multiplayer, a tunable level-based difficulty curve, and a hybrid F2P economy built for the Tier-2 Indian market.",
-      "studio": "Cracked Keyboards",
+      "studio": "Cracked Keyboards Inc.",
       "years": "2023–2025",
       "meta": {
         "Role": "Co-founder, Game & Systems Designer",
@@ -368,10 +369,10 @@
     {
       "id": "cracked-keyboards",
       "role": "Game & Systems Designer · Co-Founder",
-      "org": "Cracked Keyboards",
+      "org": "Cracked Keyboards Inc.",
       "org_kind": "Indie Game Studio",
       "start": 2023,
-      "end": 2025,
+      "end": 2026,
       "logo": "assets/img/cracked-keyboards.png",
       "summary": "Owned core gameplay systems on Pakwan Rhapsody: co-op loop, multiplayer architecture (Unity Netcode / Lobby / Relay), the level-based difficulty progression, and a hybrid F2P economy. Led a four-person remote team from GDD to a functional vertical slice.",
       "links": []
