@@ -258,7 +258,7 @@
       "title": "Remnants: A Monster's Mourning",
       "short_title": "Remnants",
       "tagline": "In chapters · 3D horde survival",
-      "blurb": "A portrait 3D hack-and-slash for phones: a half-human, half-monster hero holds off a cult by day and a skeleton horde by night while he recovers memories of his sister. It started as an October jam entry and kept growing. Chapters 1 and 2 are public; Chapter 3 is coming.",
+      "blurb": "A portrait 3D hack-and-slash for phones: a half-human, half-monster hero holds off a cult by day and a skeleton horde by night while he recovers memories of his partner. It started as an October jam entry and kept growing. Chapters 1 and 2 are public; Chapter 3 is coming.",
       "studio": "Solo · RUN.game",
       "years": "2026",
       "meta": {
@@ -295,7 +295,7 @@
         {
           "type": "image",
           "src": "assets/img/remnants-cover.webp",
-          "alt": "Remnants: A Monster's Mourning cover art: the grey-skinned hero sits on a rock holding a glowing memory, his sister's face in the sky above, with a knight, robed cultists and a row of skeletons waiting below",
+          "alt": "Remnants: A Monster's Mourning cover art: the grey-skinned hero sits on a rock holding a glowing memory, his partner's face in the sky above, with a knight, robed cultists and a row of skeletons waiting below",
           "poster": null,
           "caption": null
         }
@@ -330,7 +330,7 @@
         },
         {
           "tag": "Process",
-          "text": "The board holds every map level rendered from the game's own data on **2 m grid cells**, with each lamp, sign, gate, spawn mouth and start as its own movable marker. I design on top: a copy of the lantern sign, a pen arrow for its direction, a note for when it lights. The agents read my marks back as grid cells and build from them. One pass took the maps from 17 signs to **57**, each **lit when its way opens, dark once he reaches where it points**. Looks get decided the same way: three path materials in the same two shots, and I picked herringbone."
+          "text": "Each layout starts on a **whiteboard**, where I sketch the spaces and measure and estimate their sizes. The FigJam board then holds every map level rendered from the game's own data on **2 m grid cells**, with each lamp, sign, gate, spawn mouth and start as its own movable marker. I design on top: a copy of the lantern sign, a pen arrow for its direction, a note for when it lights. The agents read my marks back as grid cells and build from them. One pass took the maps from 17 signs to **57**, each **lit when its way opens, dark once he reaches where it points**. Looks get decided the same way: path materials compared in the same shots, tried in game and **playtested with 10 users**. Herringbone won because it sat most coherently with the art direction."
         },
         {
           "tag": "Finding",
@@ -365,7 +365,7 @@
           "src": "assets/img/remnants-ld-ground-board.jpg",
           "alt": "Three columns of in-game phone screenshots of Day 2's starting yard and first passage, identical except for the path material: stylized stone, herringbone paving and grey cobbles",
           "poster": null,
-          "caption": "The ground board: three path materials in the same two shots. Herringbone won, kept bright so the paths read lighter than the grass."
+          "caption": "The ground board: three path materials in the same two shots. Herringbone won after a 10-user playtest for fitting the art direction best, kept bright so paths read lighter than the grass."
         }
       ],
       "links": [
