@@ -1,0 +1,696 @@
+{
+  "_generated": "by Pundi (python -m pundi portfolio export). Do not edit by hand.",
+  "seo": {
+    "title": "Puneet Pandit — Game & Systems Designer",
+    "og_description": "Co-op, F2P, mobile-first systems design. Loops, economies, and difficulty that hold up under real players."
+  },
+  "identity": {
+    "name": "Puneet Pandit",
+    "headline": "Game & Systems Designer",
+    "focus": "Co-op · F2P · Mobile-first",
+    "pitch": "I tune the systems behind games: **loops, economies, and difficulty** that hold up under real players. Latest: two solo RUN.game releases, **Spice Expert: Ramu** (6th of 100 jam entries) and **Remnants: A Monster's Mourning**. Before that, co-founder and lead designer on **Pakwan Rhapsody**.",
+    "summary": "Game and systems designer for mobile-first games. Solo RUN.game releases Spice Expert: Ramu (6th of 100 jam entries) and Remnants: A Monster's Mourning; previously co-founder of Cracked Keyboards Inc. and lead designer on Pakwan Rhapsody.",
+    "about": [
+      "Since September 2026 I've been designing and shipping solo on **RUN.game**: **Spice Expert: Ramu**, a kitchen tower defence that placed 6th of 100 in RUN's September Jam, and **Remnants: A Monster's Mourning**, a 3D horde-survival game released in chapters. I design, balance and playtest them, and direct the build through a Claude Code agent workflow.",
+      "Before that I spent three years as co-founder of **Cracked Keyboards Inc.**, an indie studio, where I owned core gameplay systems end to end on our cross-platform co-op title **Pakwan Rhapsody**: the co-op loop, the multiplayer architecture, the difficulty progression, and the free-to-play economy.",
+      "What I care about is the part of design that never shows up in a screenshot: **why a system holds together**, where it breaks under real players, and what to actually change versus what to leave alone. Most of my work lives in spreadsheets and playtests before it reaches a build."
+    ],
+    "location": "Delhi, India",
+    "portrait": "assets/img/puneet-pandit.jpg",
+    "seeking": {
+      "roles": [
+        "Game Designer",
+        "Systems Designer"
+      ],
+      "genres": "Co-op · F2P · mobile-first",
+      "locations": "Delhi-NCR or remote (India)",
+      "open_to_work": true
+    },
+    "contact": {
+      "email": "punitp59@gmail.com",
+      "linkedin": "https://linkedin.com/in/puneet-pandit-gamedesigner",
+      "github": "https://github.com/offroadinggamer"
+    }
+  },
+  "intro": {
+    "badge": "Open to game design roles",
+    "cta_games": "Game Projects",
+    "cta_breakdowns": "Breakdowns"
+  },
+  "stats": [
+    {
+      "value": 3,
+      "suffix": "+",
+      "label": "Years designing systems"
+    },
+    {
+      "value": 6,
+      "suffix": "th",
+      "label": "Place of 100 jam entries"
+    },
+    {
+      "value": 3,
+      "suffix": "",
+      "label": "Games released"
+    },
+    {
+      "value": 20,
+      "suffix": "+",
+      "label": "Levels designed"
+    }
+  ],
+  "worlds": [
+    {
+      "id": "games",
+      "number": 1,
+      "name": "Game Projects",
+      "kind": "game",
+      "blurb": "Games I've designed systems for: co-op F2P, tower defence, horde survival and hyper-casual. The two RUN.game titles are solo; I designed and balanced them and directed the build through AI agents.",
+      "levels": [
+        "pakwan-rhapsody",
+        "spice-expert-ramu",
+        "remnants-a-monsters-mourning",
+        "delivery-driver"
+      ]
+    },
+    {
+      "id": "breakdowns",
+      "number": 2,
+      "name": "Breakdowns",
+      "kind": "breakdown",
+      "blurb": "Independent analyses that show how I think: scope the question to what the data can defend, group by role, name the model's own limits, and end on a decision, not a chart.",
+      "levels": [
+        "drg-weapon-balance"
+      ]
+    }
+  ],
+  "projects": {
+    "delivery-driver": {
+      "slug": "delivery-driver",
+      "kind": "game",
+      "flagship": false,
+      "title": "Delivery Driver",
+      "short_title": null,
+      "tagline": "Cracked Keyboards Inc. · Hyper-casual",
+      "blurb": "A hyper-casual runner built around session and difficulty design: keeping a 5–15 minute loop fresh through variation and pacing, not depth.",
+      "studio": "Cracked Keyboards Inc.",
+      "years": null,
+      "meta": {
+        "Type": "2D hyper-casual delivery runner",
+        "Team": "4 — a Cracked Keyboards Inc. production",
+        "Role": "Game & systems design",
+        "Platform": "Android (APK) & browser (Unity)",
+        "Status": "Released"
+      },
+      "beats": [
+        {
+          "tag": "Problem",
+          "text": "Keep a hyper-casual loop feeling fresh across short 5–15 minute sessions without adding mechanical weight."
+        },
+        {
+          "tag": "Process",
+          "text": "Designed the core run mechanic, power-up-driven gameplay variation, and a progressive difficulty ramp tuned around session length."
+        },
+        {
+          "tag": "Craft",
+          "text": "Rendered tilemaps in a **lossless pixel format** that holds up even in fast-paced play, and stabilised real-time performance by **capping animated-sprite frame rates and driving them from prefabs**. Added responsive **music feedback** on item pickups and power-ups, and built three varied levels with a variable headlight design that raises the challenge without straying from the core loop."
+        },
+        {
+          "tag": "Finding",
+          "text": "The **retro pixel aesthetic is the hook**: its nostalgia pulls players in and keeps them re-running the loop, which stress-tests the core gameplay hard. For the final level I used **colour theory**, flipping to a palette opposite the base greens so progression feels refreshing rather than repetitive."
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/delivery-driver-gameplay-screenshots.jpg",
+          "alt": "Delivery Driver gameplay screenshots",
+          "poster": null,
+          "caption": null
+        },
+        {
+          "type": "image",
+          "src": "assets/img/delivery-driver-palette-flip.jpg",
+          "alt": "Delivery Driver: a standard level in greens beside the final level, flipped to a pink and purple palette",
+          "poster": null,
+          "caption": "Left: a standard level. Right: the final level, with the palette flipped away from the base greens."
+        },
+        {
+          "type": "video",
+          "src": "assets/video/delivery-driver-gameplay.mp4",
+          "alt": "Delivery Driver gameplay",
+          "poster": "assets/img/delivery-driver-poster.jpg",
+          "caption": null
+        }
+      ],
+      "links": [
+        {
+          "label": "Play it in your browser on itch.io",
+          "href": "https://crackedkeyboards.itch.io/delivery-driver"
+        }
+      ]
+    },
+    "drg-weapon-balance": {
+      "slug": "drg-weapon-balance",
+      "kind": "breakdown",
+      "flagship": false,
+      "title": "Weapon Balance Analysis — Deep Rock Galactic",
+      "short_title": "Weapon Balance",
+      "tagline": "Data case study · Balancing",
+      "blurb": "A scoped, data-driven balance read of 24 weapons across 8 slots: what the numbers can defend, and where the model itself breaks.",
+      "studio": "Deep Rock Galactic · independent analysis",
+      "years": null,
+      "meta": {
+        "Type": "Independent systems analysis",
+        "Tools": "Excel, Python (charts)",
+        "Scope": "24 weapons across 8 slots",
+        "Format": "IMRaD writeup"
+      },
+      "beats": [
+        {
+          "tag": "Problem",
+          "text": "A static stat table can't tell you whether a game is \"balanced\": that needs play data. So I scoped the question to what the numbers can defend: within each slot, do the options look comparable on paper, or does one lead?"
+        },
+        {
+          "tag": "Process",
+          "text": "Parameterized every weapon (damage, magazine, ammo, reload, fire rate, range), derived comparative metrics with formulas stated explicitly, and grouped by role so comparisons stay fair."
+        },
+        {
+          "tag": "Finding",
+          "text": "Every slot resolved into one of three rulings: a **clear skew** with a lever to pull (the Scout marksman rifle), a set of **balanced sidegrades** to leave alone, or a **paper-vs-feel** gap where the model itself is the thing that's wrong."
+        },
+        {
+          "tag": "Limitation",
+          "text": "I named where the model breaks: base damage-per-second can't see spin-up, charge mechanics, accuracy, or weak points. Stating the limit is the point, not hiding it."
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/shots-per-second-damage-by-weapon.png",
+          "alt": "Shots-per-second damage by weapon",
+          "poster": null,
+          "caption": null
+        }
+      ],
+      "links": [
+        {
+          "label": "Read the full PDF",
+          "href": "assets/DRG_Weapon_Balance_Case_Study.pdf"
+        },
+        {
+          "label": "The spreadsheet model",
+          "href": "assets/DRG_Weapon_Balance_Analysis.xlsx"
+        },
+        {
+          "label": "The slide deck",
+          "href": "assets/DRG_Weapon_Balance_Deck.pptx"
+        }
+      ]
+    },
+    "pakwan-rhapsody": {
+      "slug": "pakwan-rhapsody",
+      "kind": "game",
+      "flagship": true,
+      "title": "Pakwan Rhapsody",
+      "short_title": null,
+      "tagline": "Flagship · Co-op F2P",
+      "blurb": "A high-pressure co-op cooking game themed on regional Indian cuisines. Cross-platform multiplayer, a tunable level-based difficulty curve, and a hybrid F2P economy built for the Tier-2 Indian market.",
+      "studio": "Cracked Keyboards Inc.",
+      "years": "2023–2025",
+      "meta": {
+        "Role": "Co-founder, Game & Systems Designer",
+        "Team": "4",
+        "Platform": "Android, iOS, PC",
+        "Engine": "Unity (Netcode / Relay)"
+      },
+      "beats": [
+        {
+          "tag": "Problem",
+          "text": "A high-pressure co-op cooking loop that had to stay fair across mobile and PC, and scale in difficulty without sessions falling apart."
+        },
+        {
+          "tag": "Process",
+          "text": "Built cross-platform multiplayer on Unity Netcode, Lobby and Relay; ran playtests; designed a hybrid F2P economy (IAP + rewarded ads) tuned for Tier-2 Indian players; authored 20+ levels themed on regional Indian cuisines."
+        },
+        {
+          "tag": "Finding",
+          "text": "In playtests, **8-player lobbies kept hitting desync** and sessions collapsed before the difficulty curve ever mattered. Player count was masquerading as a difficulty knob."
+        },
+        {
+          "tag": "Decision",
+          "text": "Pivoted to a **4-player model** so the connection held, then replaced player-count scaling with a **level-based difficulty progression** I could tune per level, independent of party size."
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "label": "View the project repo",
+          "href": "https://github.com/CrackedKeyboardsInc/PakwanRhapsody"
+        }
+      ]
+    },
+    "remnants-a-monsters-mourning": {
+      "slug": "remnants-a-monsters-mourning",
+      "kind": "game",
+      "flagship": false,
+      "title": "Remnants: A Monster's Mourning",
+      "short_title": "Remnants",
+      "tagline": "In chapters · 3D horde survival",
+      "blurb": "A portrait 3D hack-and-slash for phones: a half-human, half-monster hero holds off a cult by day and a skeleton horde by night while he recovers memories of his sister. It started as an October jam entry and kept growing. Chapters 1 and 2 are public; Chapter 3 is coming.",
+      "studio": "Solo · RUN.game",
+      "years": "2026",
+      "meta": {
+        "Role": "Solo designer (systems, level design, balance, playtests)",
+        "Origin": "RUN October Jam 2026, \"Monster Mash\"",
+        "Platform": "Mobile-first (RUN.game), portrait, one thumb; tested on a Samsung S20 FE",
+        "Stack": "TypeScript, three.js, Vite, RUN SDK",
+        "Build": "I designed, balanced and playtested it, and directed the implementation through a Claude Code multi-agent workflow: written briefs, one agent per system, a QA gate and 45 automated checks before every merge",
+        "Status": "Chapters 1 and 2 public (v1.36.0), Chapter 3 in development"
+      },
+      "beats": [
+        {
+          "tag": "Problem",
+          "text": "A horde game on a phone loses people two ways: too easy to feel anything, or too hard to come back to. Each chapter runs **Day, Night, Day, Night, a memory, then a boss**, and one day-and-night pair has to fit a **5 to 10 minute session**, played with one thumb in portrait."
+        },
+        {
+          "tag": "Process",
+          "text": "New forms come from beating bosses (Rend, Bone Edge, Maul, Lash). Between levels you **pick 1 of 3 scrolls** from a 28-scroll catalogue: mobility, attack timing, specials and skills. It replaced the currency-bought skill tree in my first GDD, so every level now ends in a choice instead of a balance to save up."
+        },
+        {
+          "tag": "Finding",
+          "text": "Night finishers fired at 25 skeletons alive. Two measured runs showed a player who is actually fighting **never gets past 24 of the 28**, so the finisher only ever came from the timer. I dropped it to 22 on Nights 2 to 4 and gave Night 3, where the push trickles in through gates, its own rule. My own playtest found that **\"Rise again\" wiped the level's kills and time**, so runs now persist until a win or a quit, falls cost points, and every level ends in an S/A/B/C rank."
+        },
+        {
+          "tag": "Decision",
+          "text": "Difficulty adapts, but **only the pacing**. Three hidden tiers, read from in-play signals on the device, change spawn pacing, wave sizes and lulls; **enemy health and damage never change**. A boss that beats you three times eases one step without telling you: longer gaps and wind-ups, shorter combos, same health and damage."
+        },
+        {
+          "tag": "Retention",
+          "text": "A post-launch audit found nothing reached a player once they left: no reminder, and a chapter-end card that said nothing about what came next. I added a \"what's next\" line that flips through **LiveOps config** without a build, and **two return reminders**, about 24 and 72 hours out, then silence. No ads, no energy, no login streaks and no FOMO events, by design: a new chapter is the reason to come back."
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/remnants-cover.webp",
+          "alt": "Remnants: A Monster's Mourning cover art: the grey-skinned hero sits on a rock holding a glowing memory, his sister's face in the sky above, with a knight, robed cultists and a row of skeletons waiting below",
+          "poster": null,
+          "caption": null
+        }
+      ],
+      "links": [
+        {
+          "label": "Play it on RUN",
+          "href": "https://run.world/puneetmakes/remnants-a-monsters-mourning"
+        }
+      ]
+    },
+    "spice-expert-ramu": {
+      "slug": "spice-expert-ramu",
+      "kind": "game",
+      "flagship": false,
+      "title": "Spice Expert: Ramu",
+      "short_title": "Spice Expert",
+      "tagline": "6th of 100 · Tower defence",
+      "blurb": "A portrait kitchen tower defence: stations are towers, dish tickets are enemies, and anything that reaches the pass is a walkout. Built solo for RUN's September Jam 2026, where it placed 6th of 100 entries.",
+      "studio": "Solo · RUN.game",
+      "years": "2026",
+      "meta": {
+        "Role": "Solo designer (design, balance, economy, playtests)",
+        "Jam": "RUN September Jam 2026, theme \"Back to Work\"",
+        "Platform": "Web and mobile (RUN.game), portrait, English and Hindi",
+        "Stack": "TypeScript, Pixi.js, React, Vite, RUN SDK (from RUN's tower-defence starter kit)",
+        "Build": "I designed, balanced and playtested it, and directed the implementation through a Claude Code multi-agent workflow that wrote most of the code"
+      },
+      "beats": [
+        {
+          "tag": "Problem",
+          "text": "The jam theme was **Back to Work**, and the easy answer was a kitchen skin on a generic tower defence. I made the job the rules instead: stations are towers, dish tickets are enemies, the rail is the path, and a ticket that reaches the pass is a **walkout**. It also had to teach itself to someone arriving from a shared link, so a cold boot drops you straight into a run."
+        },
+        {
+          "tag": "Process",
+          "text": "I capped the design at **two primary mechanics** on day one and marked everything else cuttable. The simulation runs apart from the renderer, so one command plays **five scripted play styles** against the real engine. Each result is a contract, not an observation: the balanced player loses **no lives on levels 1 to 12**, the miser must still lose, and a fully upgraded player must die **between levels 85 and 110**. It held across 24 build rounds."
+        },
+        {
+          "tag": "Finding",
+          "text": "The simulation showed competent players **out-earning the difficulty curve** and flattening the back half. The live funnel backed the opening: of 824 sessions, **81% started a run and 54% cleared wave 1** with no tutorial gate. The real leak was the 19% who never started at all."
+        },
+        {
+          "tag": "Decision",
+          "text": "I put a **deliberate income cliff at level 11**: the wave bonus drops from 25 to 6 and kill bounties to 0.55x, about **76% less income** in one step, so the mid-game is about placement, not money. The maxed player dying at level 90 instead of the cap is that cliff working. I also **cut a finished-looking second mode**, a conveyor-belt kitchen that was never the reason anyone played: 7 files, 165 to 123 assets, 906 kB lighter."
+        },
+        {
+          "tag": "Result",
+          "text": "**6th of 100 entries, 638 daily unique players and 942 plays.** The miss I learned most from: I put a daily reward on the main menu, the one screen a cold boot never shows, and **its popup opened zero times across 29 players**. Where a player starts is a constraint on everything you add later."
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/img/spice-expert-ramu-cover.webp",
+          "alt": "Spice Expert: Ramu cover art: Ramu, a line cook in a bandana, works a flaming pan under a rail of order tickets in a busy restaurant kitchen",
+          "poster": null,
+          "caption": null
+        }
+      ],
+      "links": [
+        {
+          "label": "Play it on RUN",
+          "href": "https://run.world/puneetmakes/spice-expert-ramu"
+        },
+        {
+          "label": "Source and full design record on GitHub",
+          "href": "https://github.com/OffroadingGamer/Spice-Expert-Ramu"
+        }
+      ]
+    }
+  },
+  "experience": [
+    {
+      "id": "independent",
+      "role": "Independent Game Designer",
+      "org": "RUN.game (solo releases)",
+      "org_kind": "Independent",
+      "start": 2026,
+      "end": null,
+      "logo": null,
+      "summary": "Designed, balanced and shipped two mobile-first games solo on RUN.game: Spice Expert: Ramu, a kitchen tower defence that placed 6th of 100 entries in RUN's September Jam 2026, and Remnants: A Monster's Mourning, a story-led 3D horde survival game released in chapters. Owned design, economy, analytics and playtests, and directed the implementation through a Claude Code multi-agent workflow.",
+      "links": []
+    },
+    {
+      "id": "cracked-keyboards",
+      "role": "Game & Systems Designer · Co-Founder",
+      "org": "Cracked Keyboards Inc.",
+      "org_kind": "Indie Game Studio",
+      "start": 2023,
+      "end": 2026,
+      "logo": "assets/img/cracked-keyboards.png",
+      "summary": "Owned core gameplay systems on Pakwan Rhapsody: co-op loop, multiplayer architecture (Unity Netcode / Lobby / Relay), the level-based difficulty progression, and a hybrid F2P economy. Led a four-person remote team from GDD to a functional vertical slice.",
+      "links": []
+    },
+    {
+      "id": "outscal",
+      "role": "Marketing & Community (Intern)",
+      "org": "Outscal",
+      "org_kind": "Game-Dev E-Learning",
+      "start": 2021,
+      "end": 2021,
+      "logo": "assets/img/outscal.png",
+      "summary": "Ran product launches on Product Hunt, built community documentation databases, and shaped outreach aimed at aspiring game developers.",
+      "links": []
+    },
+    {
+      "id": "food-vybe",
+      "role": "Graphic Designer (Intern)",
+      "org": "Food Vybe Technology · Tread Nutrition",
+      "org_kind": "Startups",
+      "start": 2020,
+      "end": 2021,
+      "logo": "assets/img/food-vybe.png",
+      "summary": "Early design work: visual layouts, illustration, and promotional content across the Adobe Creative Suite for two startups.",
+      "links": [
+        {
+          "label": "Food Vybe certificate",
+          "href": "assets/certs/FoodVybe_Certificate.png"
+        },
+        {
+          "label": "Completion letter",
+          "href": "assets/certs/FoodVybe_Letter.pdf"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Certified AI Product & Content Creation Specialist",
+      "institution": "be10x · AI Career Accelerator Program",
+      "year": 2026,
+      "note": "Certificate of Mastery",
+      "credential": "assets/certs/be10x_AI_Career_Accelerator.pdf",
+      "kind": "course"
+    },
+    {
+      "title": "Essentials of Game Design",
+      "institution": "Backstage Pass Institute of Gaming",
+      "year": 2025,
+      "note": "40 hrs · Qualified",
+      "credential": "assets/certs/BackstagePass.png",
+      "kind": "course"
+    },
+    {
+      "title": "Full-stack Game Development Program",
+      "institution": "Outscal",
+      "year": 2022,
+      "note": null,
+      "credential": null,
+      "kind": "course"
+    },
+    {
+      "title": "Advanced Program in Interactive Design & Games",
+      "institution": "MAAC Pitampura",
+      "year": 2022,
+      "note": null,
+      "credential": null,
+      "kind": "course"
+    },
+    {
+      "title": "Bachelor of Computer Applications",
+      "institution": "BVIMR, New Delhi",
+      "year": 2021,
+      "note": null,
+      "credential": null,
+      "kind": "degree"
+    },
+    {
+      "title": "Introduction to Video Game Development with Unity",
+      "institution": "UPValenciaX · Universitat Politècnica de València",
+      "year": 2020,
+      "note": "edX Verified",
+      "credential": "https://courses.edx.org/certificates/8d5c5f210aa84bcda570594ca1a4ef7a",
+      "kind": "course"
+    }
+  ],
+  "skills": {
+    "design": [
+      {
+        "group": "Systems & economy",
+        "items": [
+          "Core loops",
+          "Difficulty scaling",
+          "Adaptive difficulty",
+          "Progression",
+          "F2P economy (IAP / ads)",
+          "Game balancing",
+          "Balance simulation",
+          "Monetization tuning"
+        ]
+      },
+      {
+        "group": "Multiplayer & co-op",
+        "items": [
+          "Co-op design",
+          "Lobby / Relay logic",
+          "Matchmaking",
+          "Session stability",
+          "Player roles"
+        ]
+      },
+      {
+        "group": "Live ops & analytics",
+        "items": [
+          "Funnel design",
+          "FTUE",
+          "Retention design",
+          "Return notifications",
+          "Leaderboards",
+          "LiveOps config",
+          "Rewarded ads"
+        ]
+      },
+      {
+        "group": "Production & UX",
+        "items": [
+          "GDD authoring",
+          "UX / onboarding",
+          "Level design",
+          "Game feel",
+          "Localisation (EN / HI)",
+          "Scope cutting",
+          "Rapid prototyping",
+          "Playtest-driven iteration"
+        ]
+      }
+    ],
+    "technical": [
+      {
+        "group": "Engines & languages",
+        "items": [
+          "Unity (2D / 3D)",
+          "C#",
+          "Unity Gaming Services",
+          "Unity Netcode"
+        ]
+      },
+      {
+        "group": "Data & balancing",
+        "items": [
+          "Excel / Sheets",
+          "SQL (PL/SQL foundation)",
+          "Unity Profiler",
+          "A/B thinking"
+        ]
+      },
+      {
+        "group": "Web stack (shipped with)",
+        "items": [
+          "TypeScript",
+          "three.js",
+          "Pixi.js",
+          "React",
+          "Vite",
+          "RUN SDK"
+        ]
+      },
+      {
+        "group": "AI-directed development",
+        "items": [
+          "Claude Code multi-agent workflows",
+          "Agent briefs & QA gates",
+          "Regression checks"
+        ]
+      },
+      {
+        "group": "Pipeline & tools",
+        "items": [
+          "Git",
+          "Figma",
+          "Blender",
+          "Adobe Creative Suite",
+          "Meshy · Mixamo"
+        ]
+      }
+    ]
+  },
+  "models": {
+    "pakwan-rhapsody": null,
+    "spice-expert-ramu": null,
+    "remnants-a-monsters-mourning": [
+      {
+        "src": "assets/models/remnants/shrine_candles.glb",
+        "size": 1.5,
+        "x": -0.35,
+        "y": 0,
+        "z": -0.4,
+        "ry": 0
+      },
+      {
+        "src": "assets/models/remnants/gravestone.glb",
+        "size": 0.55,
+        "x": 0.8,
+        "y": 0,
+        "z": -0.25,
+        "ry": -15.0
+      },
+      {
+        "src": "assets/models/remnants/hero.glb",
+        "height": 1.3,
+        "x": 0.2,
+        "y": 0,
+        "z": 0.45,
+        "ry": 10.0,
+        "idle": "assets/models/anims/idle.glb"
+      }
+    ],
+    "delivery-driver": [
+      {
+        "src": "assets/models/delivery-driver/car.glb",
+        "size": 1.9,
+        "x": -0.15,
+        "y": 0,
+        "z": -0.15,
+        "ry": -30.0
+      },
+      {
+        "src": "assets/models/delivery-driver/driver.glb",
+        "height": 1.0,
+        "x": 0.85,
+        "y": 0,
+        "z": 0.6,
+        "ry": -20.0,
+        "idle": "assets/models/anims/idle.glb"
+      }
+    ],
+    "drg-weapon-balance": [
+      {
+        "src": "assets/models/drg/bucket_pickaxes.glb",
+        "size": 0.9,
+        "x": -0.45,
+        "y": 0,
+        "z": -0.1,
+        "ry": 0
+      },
+      {
+        "src": "assets/models/drg/pickaxe_gold.glb",
+        "height": 1.0,
+        "x": 0.45,
+        "y": 0,
+        "z": 0.25,
+        "ry": 30.0
+      },
+      {
+        "src": "assets/models/drg/hammer.glb",
+        "height": 0.9,
+        "x": 0.1,
+        "y": 0,
+        "z": -0.55,
+        "ry": -40.0
+      }
+    ],
+    "avatar": [
+      {
+        "src": "assets/models/avatar/protagonist.glb",
+        "height": 1.35,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "ry": 0,
+        "idle": "assets/models/anims/idle.glb",
+        "walk": "assets/models/anims/walk.glb"
+      }
+    ]
+  },
+  "menus": {
+    "character": "Character Sheet",
+    "skills": "Skill Tree",
+    "achievements": "Achievements",
+    "contact": "Co-op Invite"
+  },
+  "contact_copy": {
+    "heading": "Looking for a player two?",
+    "body": "If you're building co-op or free-to-play games and want someone who reasons about the loops underneath, I'd like to hear from you."
+  },
+  "theme": {
+    "name": "toybox",
+    "colors": {
+      "sky": "#8FD3FF",
+      "sky_deep": "#5BB8F0",
+      "grass": "#3FBF6B",
+      "grass_dark": "#2E9E58",
+      "sand": "#F4E3B5",
+      "coin": "#FFD23F",
+      "heart": "#FF5A5F",
+      "cobalt": "#2B4CFF",
+      "ink": "#11162B",
+      "ink_soft": "#3A4060",
+      "paper": "#FFFFFF"
+    },
+    "fonts": {
+      "display": "Rubik",
+      "body": "Inter"
+    },
+    "outline_px": 3,
+    "shadow_px": 4,
+    "radius_px": 14
+  }
+}
