@@ -411,6 +411,14 @@
   ],
   "education": [
     {
+      "title": "Certified AI Product & Content Creation Specialist",
+      "institution": "be10x · AI Career Accelerator Program",
+      "year": 2026,
+      "note": "Certificate of Mastery",
+      "credential": "assets/certs/be10x_AI_Career_Accelerator.pdf",
+      "kind": "course"
+    },
+    {
       "title": "Essentials of Game Design",
       "institution": "Backstage Pass Institute of Gaming",
       "year": 2025,
